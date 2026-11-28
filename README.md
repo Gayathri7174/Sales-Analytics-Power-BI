@@ -31,5 +31,5 @@ Interactive sales analytics dashboard built using Power BI
 
 ## Dashboard Preview
 
-![Sales Dashboard](Screenshot 2026-11-27 191056.png)
-![Sales Dashboard](Screenshot 2026-11-27 191150.png)
+Screenshot 2026-11-27 191056.png
+
